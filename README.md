@@ -10,6 +10,11 @@ Tiny Tapeout is an educational project that aims to make it easier and cheaper t
 
 To learn more and get started, visit https://tinytapeout.com.
 
+## Process design kit
+
+- IHP-Open-PDK commit `e73adb4045731ddec21634146d536380057f6a26`, variant `ihp-sg13cmos5l`
+- LibreLane 3.1.0 (shuttle TTIHP27a)
+
 ## Set up your Verilog project
 
 1. Add your Verilog files to the `src` folder.
